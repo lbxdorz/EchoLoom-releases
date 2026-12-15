@@ -2,7 +2,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-Hant.md)
 
-Real-time bilingual subtitles and AI meeting notes for desktop. Ready to use out of the box with no API key setup required.
+Real-time bilingual subtitles and AI meeting notes for desktop.
 
 **Supported builds:** Windows x64 · Windows ARM64 · macOS Apple Silicon (macOS 15+) · macOS Intel (macOS 15+)
 

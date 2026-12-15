@@ -2,7 +2,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-Hant.md)
 
-实时双语字幕与 AI 会议纪要桌面工具。安装完成打开即可直接使用，无需填写任何 API Key。
+实时双语字幕与 AI 会议纪要桌面工具。
 
 **支持的安装包：** Windows x64 · Windows ARM64 · macOS Apple 芯片（macOS 15+）· macOS Intel（macOS 15+）
 
