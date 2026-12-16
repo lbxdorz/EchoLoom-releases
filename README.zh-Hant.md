@@ -6,7 +6,7 @@
 
 **支援的安裝包：** Windows x64 · Windows ARM64 · macOS Apple 晶片（macOS 15+）· macOS Intel（macOS 15+）
 
-**手動下載：** 前往 [Releases 最新版本](https://github.com/lbxdorz/EchoLoom-releases/releases/latest) 下載對應系統的安裝檔（Windows 選 `.exe`；macOS 選 `.dmg` 或 `.zip`）。
+**手動下載：** 前往 [Releases 最新版本](https://github.com/linden-works/EchoLoom-releases/releases/latest) 下載對應系統的安裝檔（Windows 選 `.exe`；macOS 選 `.dmg` 或 `.zip`）。
 
 ## 用 AI 助手安裝
 
@@ -14,7 +14,7 @@
 2. 貼上以下指令：
 
 ```text
-請閱讀 https://raw.githubusercontent.com/lbxdorz/EchoLoom-releases/main/README.zh-Hant.md ，在本機安裝最新版 聲瀾 EchoLoom。安裝完成並開啟程式後停止；若 macOS 需要開啟系統音訊錄製或麥克風權限，請提醒我自行授權。
+請閱讀 https://raw.githubusercontent.com/linden-works/EchoLoom-releases/main/README.zh-Hant.md ，在本機安裝最新版 聲瀾 EchoLoom。安裝完成並開啟程式後停止；若 macOS 需要開啟系統音訊錄製或麥克風權限，請提醒我自行授權。
 ```
 
 3. 助手完成下載、校驗並開啟 **聲瀾 EchoLoom** 後，即可直接開始使用；macOS 首次使用請依提醒開啟「螢幕與系統音訊錄製（僅系統音訊錄製）」與「麥克風」權限後按 `⌘ Q` 重新開啟。
@@ -27,7 +27,7 @@
 
 規則：
 
-- 只使用 [EchoLoom-releases](https://github.com/lbxdorz/EchoLoom-releases/releases) 的官方資產。
+- 只使用 [EchoLoom-releases](https://github.com/linden-works/EchoLoom-releases/releases) 的官方資產。
 - 不要改用自行猜測的鏡像站。
 - 不要使用 `sudo`／系統管理員權限。
 - 不要結束已在運行的 EchoLoom（除非使用者明確要求覆蓋升級）。
@@ -39,7 +39,7 @@
 優先讀取靜態清單 `latest.json`（不耗用 GitHub API 額度）：
 
 ```bash
-EL_REPO='https://github.com/lbxdorz/EchoLoom-releases'
+EL_REPO='https://github.com/linden-works/EchoLoom-releases'
 EL_MANIFEST_URL="$EL_REPO/releases/latest/download/latest.json"
 ```
 
@@ -74,7 +74,7 @@ EL_MANIFEST_URL="$EL_REPO/releases/latest/download/latest.json"
 ```bash
 bash <<'SH'
 set -eu
-EL_REPO='https://github.com/lbxdorz/EchoLoom-releases'
+EL_REPO='https://github.com/linden-works/EchoLoom-releases'
 EL_MANIFEST=$(curl -fLsS "$EL_REPO/releases/latest/download/latest.json")
 EL_MACHINE=$(uname -m)
 EL_TRANSLATED=$(sysctl -in sysctl.proc_translated 2>/dev/null || true)
@@ -142,7 +142,7 @@ xattr -dr com.apple.quarantine /Applications/EchoLoom.app
 
 ```powershell
 $ErrorActionPreference = 'Stop'
-$repo = 'https://github.com/lbxdorz/EchoLoom-releases'
+$repo = 'https://github.com/linden-works/EchoLoom-releases'
 $manifest = Invoke-RestMethod -Uri "$repo/releases/latest/download/latest.json"
 $tag = $manifest.tag_name
 if ($tag -notmatch '^v[0-9]') { throw "Unexpected tag: $tag" }

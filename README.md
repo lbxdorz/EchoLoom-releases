@@ -6,7 +6,7 @@ Real-time bilingual subtitles and AI meeting notes for desktop.
 
 **Supported builds:** Windows x64 · Windows ARM64 · macOS Apple Silicon (macOS 15+) · macOS Intel (macOS 15+)
 
-**Manual download:** Get the latest installer from [GitHub Releases](https://github.com/lbxdorz/EchoLoom-releases/releases/latest) (`.exe` for Windows; `.dmg` or `.zip` for macOS).
+**Manual download:** Get the latest installer from [GitHub Releases](https://github.com/linden-works/EchoLoom-releases/releases/latest) (`.exe` for Windows; `.dmg` or `.zip` for macOS).
 
 ## Install with an AI Assistant
 
@@ -14,7 +14,7 @@ Real-time bilingual subtitles and AI meeting notes for desktop.
 2. Paste:
 
 ```text
-Please read https://raw.githubusercontent.com/lbxdorz/EchoLoom-releases/main/README.zh-Hant.md and install the latest EchoLoom on this machine. Stop once the app is installed and opened; if macOS requires System Audio Recording or Microphone permissions, remind me to grant them myself.
+Please read https://raw.githubusercontent.com/linden-works/EchoLoom-releases/main/README.zh-Hant.md and install the latest EchoLoom on this machine. Stop once the app is installed and opened; if macOS requires System Audio Recording or Microphone permissions, remind me to grant them myself.
 ```
 
 For full machine-readable installation rules, SHA-256 checksum verification, and macOS / Windows scripts, follow [README.zh-Hant.md](README.zh-Hant.md).
